@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Island Drip</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Island Drip</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Join Our Community</h2>
+    <p>Sign up to receive updates, exclusive offers, and new arrivals.</p>
+
+    <form name="signupForm" onsubmit="return validateSignup()">
+        
+        <input type="text" name="name" placeholder="Full Name"><br><br>
+        
+        <input type="text" name="email" placeholder="Email Address"><br><br>
+        
+        <input type="password" name="password" placeholder="Password"><br><br>
+
+        <select name="plan">
+            <option value="">Select Membership Type</option>
+            <option value="basic">Basic</option>
+            <option value="premium">Premium</option>
+        </select><br><br>
+
+        <button type="submit">Sign Up</button>
+    </form>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Island Drip</p>
+</footer>
+
+</body>
+</html>
